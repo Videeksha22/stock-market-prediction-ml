@@ -143,3 +143,4 @@ jupyter notebook Stock_Market_Prediction.ipynb
 * Precision is a more meaningful metric than accuracy for trading problems
 
 ---
+> ⚠️ **Disclaimer:** This project is for **educational and research purposes only**. Stock market prediction is inherently uncertain, and this model is **not financial advice**.
